@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="BavmTemperaturas" id="0">
+    <mxGraphModel dx="604" dy="515" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TR" parent="1" style="swimlane;startSize=40;fillColor=#d5e8d4;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="TemperaturaRequest" vertex="1">
+          <mxGeometry height="100" width="220" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TR_f0" parent="TR" style="text;strokeColor=none;fillColor=#fff2cc;align=left;spacingLeft=4;fontSize=10;" value="- celsius: double" vertex="1">
+          <mxGeometry height="20" width="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TR_m0" parent="TR" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ getCelsius(): double" vertex="1">
+          <mxGeometry height="20" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TR_m1" parent="TR" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ setCelsius(double): void" vertex="1">
+          <mxGeometry height="20" width="220" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes" parent="1" style="swimlane;startSize=40;fillColor=#d5e8d4;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="TemperaturaResponse" vertex="1">
+          <mxGeometry height="140" width="240" x="340" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes_f0" parent="TRes" style="text;strokeColor=none;fillColor=#fff2cc;align=left;spacingLeft=4;fontSize=10;" value="- celsius: double" vertex="1">
+          <mxGeometry height="20" width="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes_f1" parent="TRes" style="text;strokeColor=none;fillColor=#fff2cc;align=left;spacingLeft=4;fontSize=10;" value="- fahrenheit: double" vertex="1">
+          <mxGeometry height="20" width="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes_m0" parent="TRes" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ getCelsius(): double" vertex="1">
+          <mxGeometry height="20" width="240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes_m1" parent="TRes" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ getFahrenheit(): double" vertex="1">
+          <mxGeometry height="20" width="240" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="TRes_m2" parent="TRes" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ setters..." vertex="1">
+          <mxGeometry height="20" width="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="TS" parent="1" style="swimlane;startSize=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="TemperaturaService" vertex="1">
+          <mxGeometry height="80" width="260" x="60" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="TS_m0" parent="TS" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ convertir(double): TemperaturaResponse" vertex="1">
+          <mxGeometry height="20" width="260" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TC" parent="1" style="swimlane;startSize=40;fillColor=#f8cecc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" value="TemperaturaController" vertex="1">
+          <mxGeometry height="80" width="260" x="200" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="TC_f0" parent="TC" style="text;strokeColor=none;fillColor=#fff2cc;align=left;spacingLeft=4;fontSize=10;" value="- temperaturaService: TemperaturaService" vertex="1">
+          <mxGeometry height="20" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TC_m0" parent="TC" style="text;strokeColor=none;fillColor=#f8cecc;align=left;spacingLeft=4;fontSize=10;" value="+ convertir(double): TemperaturaResponse" vertex="1">
+          <mxGeometry height="20" width="260" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="E0" edge="1" parent="1" source="TS" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;" target="TRes" value="crea">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" edge="1" parent="1" source="TC" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;" target="TS" value="inyecta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h9Vgnr9qRSsu-_H36L6A-1" edge="1" parent="1" source="TRes" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=-0.012;exitY=0.179;exitDx=0;exitDy=0;exitPerimeter=0;" target="TR" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="100" as="sourcePoint" />
+            <mxPoint x="330" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
